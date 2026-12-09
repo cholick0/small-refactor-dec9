@@ -9,7 +9,7 @@ import { writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "refactor: rename `usr` to `user` (214 files changed, 8,412 insertions(+), 8,412 deletions(-)) — no behavior change";
+  "refactor: rename `usr` to `user` (214 files changed, 8,412 insertions(+), 8,411 deletions(-)) — no behavior change intended";
 
 // In-program gate validation: UTF-8 text, 1-140 characters, not only whitespace.
 function validateGate(text: string): void {
